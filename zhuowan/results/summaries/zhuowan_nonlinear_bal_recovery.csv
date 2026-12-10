@@ -1,0 +1,5 @@
+dataset,method,n_selected,true_pos,false_pos,tp_linear,tp_quadratic,tp_interaction,pr_auc,f1_minority
+synth_nl_p30_bal,elastic_net__nl_bal,10.6,5.2,5.4,4.0,0.4,0.8,0.7291474655348563,0.6617746178622385
+synth_nl_p30_bal,lasso__nl_bal,17.2,7.0,10.2,4.0,0.6,2.4,0.7196411565683678,0.6686104445991051
+synth_nl_p500_bal,elastic_net__nl_bal,269.0,7.4,261.6,4.0,1.0,2.4,0.5841529822151814,0.5154969857493379
+synth_nl_p500_bal,lasso__nl_bal,141.0,5.4,135.6,3.6,0.6,1.2,0.5569252363471713,0.5120812512021585

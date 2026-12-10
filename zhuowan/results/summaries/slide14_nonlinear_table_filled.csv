@@ -1,0 +1,6 @@
+Selector,p30_Lin,p30_Int,p30_Sq,p30_Noise,p500_Lin,p500_Int,p500_Sq,p500_Noise
+LASSO,4.0,2.4,0.6,10.2,3.6,1.2,0.6,135.6
+Elastic net,4.0,0.8,0.4,5.4,4.0,2.4,1.0,261.6
+RF importance,3.4,0.2,1.8,0.6,3.2,0.4,2.0,62.4
+Kernel RFE,3.6,4.0,2.0,8.4,2.6,0.8,0.8,51.8
+Stability selection,1.4,0.0,0.0,0.0,0.8,0.0,0.0,0.0
