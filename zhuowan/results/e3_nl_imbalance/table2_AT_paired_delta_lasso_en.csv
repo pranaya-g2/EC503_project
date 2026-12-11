@@ -1,0 +1,7 @@
+selector,pi,AT_paired_delta_RF,n_folds,n_tables
+LASSO,0.5,-0.021,25,5
+LASSO,0.2,-0.039,25,5
+LASSO,0.05,0.064,25,5
+Elastic net,0.5,-0.014,25,5
+Elastic net,0.2,-0.052,25,5
+Elastic net,0.05,0.047,25,5
