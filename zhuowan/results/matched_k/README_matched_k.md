@@ -14,7 +14,7 @@ Unweighted LASSO and elastic-net rankings with fixed-k baseline refits.
 - Seed 503 shared folds. Selection runtime excludes refit.
 
 ## Code
-- `code/member_b_selectors.py` (`lasso_rank`, `elastic_net_rank`)
-- `code/run_member_b_matched_k.py`
-- `code/summarize_matched_k.py`
-- `code/baselines.py`
+- `code_zhuowan/member_b_selectors.py` (`lasso_rank`, `elastic_net_rank`)
+- `code_zhuowan/run_member_b_matched_k.py`
+- `code_zhuowan/summarize_matched_k.py`
+- `code_zhuowan/baselines.py`

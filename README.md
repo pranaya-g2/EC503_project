@@ -9,13 +9,15 @@ Zhuowan Wen (zhuowan@bu.edu)
 
 ## What this folder contains
 
-The `code` directory holds runnable Python for LASSO and elastic net selection (Zhuowan), the shared fold harness in `shared_data.py`, and `baselines.py` for the four shared refit models.
+Member code folders
+- `code_zhuowan`: LASSO and elastic net (Zhuowan), shared fold harness `shared_data.py`, and `baselines.py`
+- `code_jasmine`: RF importance and evaluation helpers (Jasmine)
+- `code_rfe_ssel`: kernel RFE and stability selection (Pranaya)
 
-The `zhuowan/results` directory holds summary CSVs from completed runs, including matched-k (E1) outputs under `zhuowan/results/matched_k/` and rankings under `zhuowan/results/rankings/`. Full fold level CSVs can be regenerated locally.
+Zhuowan outputs
+- `zhuowan/results`: as-tuned summaries, matched-k (E1), E3 nonlinear imbalance, and rankings
 
-The `zhuowan/final_report` directory holds Zhuowan's Writer B draft sections (tex, pdf, docx) and figures for the group report.
-
-Data tables are not stored in git. Place them under `data` as described below, or generate the add on synthetic tables with `code/generate_addon_data.py`.
+Data tables live under `data/` (partially in git). Generate extra synthetic tables with `code_zhuowan/generate_addon_data.py` if needed.
 
 ## Data layout
 
@@ -36,13 +38,14 @@ Bioresponse is OpenML 4134. The analyzed files keep y=1 as the positive or minor
 
 ## How to run Zhuowan selectors (as-tuned)
 
-From `code` after installing numpy, pandas, scikit-learn, and scipy
+From `code_zhuowan` after installing numpy, pandas, scikit-learn, and scipy
 
 ```
 python run_member_b_bal.py
 python run_member_b.py
 python run_member_b_nonlinear_bal.py
 python run_member_b_phase3_bio.py
+python run_member_b_e3_nl_imbalance.py
 ```
 
 `member_b_selectors.py` chooses columns with penalized logistic regression (saga). LASSO uses l1_ratio=1. Elastic net uses l1_ratio=0.5. Penalty strength is chosen by stratified 3 fold average precision on the training fold. The shared runner then refits logistic regression and a random forest on the kept columns.
@@ -76,9 +79,10 @@ zhuowan/results/rankings/elastic_net.csv
 zhuowan/results/matched_k/lasso__matched_k.csv
 zhuowan/results/matched_k/elastic_net__matched_k.csv
 zhuowan/results/matched_k/member_b_matched_k_summary_test.csv
+zhuowan/results/e3_nl_imbalance/
 ```
 
-See `zhuowan/results/matched_k/README_matched_k.md` for column details.
+See `zhuowan/results/matched_k/README_matched_k.md` and `zhuowan/results/e3_nl_imbalance/README_e3.md` for file details.
 
 ## Notes for graders
 
